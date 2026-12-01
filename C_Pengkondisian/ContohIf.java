@@ -6,7 +6,7 @@ public class ContohIf {
         }
         // if dengan variabel 
         int x = 20;
-        int y = 18;
+        int y = 25;
         if (x > y) {
            System.out.println("x lebih besar dari y"); 
         }
