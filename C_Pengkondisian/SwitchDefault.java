@@ -1,6 +1,6 @@
 public class SwitchDefault {
     public static void main(String[] args) {
-        int day = 4;
+        int day = 7;
         switch (day) {
             case 6:
                 System.out.println("Hari ini hari Sabtu");
